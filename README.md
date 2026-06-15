@@ -7,6 +7,9 @@ Trained on [DocCornerDataset](https://huggingface.co/datasets/mapo80/DocCornerDa
 ## Setup
 
 ```bash
+git clone https://github.com/banidprajapati/document-segmentation.git
+cd document-segmentation
+
 uv sync
 ```
 
