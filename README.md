@@ -1,6 +1,6 @@
 # Document Segmentation
 
-U-Net (MobileNetV2 encoder) for document segmentation — detects and extracts documents from images using corner-based polygon masks.
+U-Net (MobileNetV2 encoder) for document segmentation — detects and extracts documents from images using polygon masks.
 
 Trained on [DocCornerDataset](https://huggingface.co/datasets/mapo80/DocCornerDataset) from HuggingFace.
 
